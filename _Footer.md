@@ -1,1 +1,1 @@
-I kept this links to because I don’t have a webhoster
+I kept this links because I don’t have a webhoster
