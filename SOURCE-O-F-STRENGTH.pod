@@ -72,7 +72,7 @@ a:hover {
 <a href="http://medhanealem.freetzi.com/Last Supper.html" target="_blank">Last supper</a> |
 <a href="https://medhanealem.freetzi.com/John The Baptist.html">John The Baptist</a> |
 <a href="http://medhanealem.freetzi.com/Saint George.html">Martyrs</a>
-</b></h5></td>
+</b></h5></td>.  
 </tr><tr>
 <td>
 <p>
