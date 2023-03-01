@@ -8,3 +8,5 @@ The sun became dark when it saw its <a href="https://en.wikipedia.org/wiki/Jesus
 ### [Medhanealem's](https://yaredtade.github.io/MJgithub.io)
   
 ### [Mariam's page](https://yaredtade.github.io/MJgithub.io/StMariam.html)
+
+![47FAA2A4-7E6A-41E7-BF82-90C7E3930038](https://user-images.githubusercontent.com/124126113/217396968-cb37ac48-0988-4f45-a107-2afbfe403c10.jpeg)
